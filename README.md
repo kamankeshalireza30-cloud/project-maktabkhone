@@ -1,115 +1,86 @@
-# 🎓 پروژه‌های پایتون - دوره مکتبخونه
+# 🐍 Python Practice Projects - Maktabkhooneh
 
-![ython Version](htts://img.shields.io/badge/ython-3.x-blue.svg)
-![License](htts://img.shields.io/badge/license-MIT-green.svg)
-![Status](htts://img.shields.io/badge/status-comleted-brightgreen.svg)
+![Python Version](https://img.shields.io/badge/python-3.6%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Status](https://img.shields.io/badge/status-learning-inprogress)
 
-## 📌 معرفی پروژه
+## 📌 About This Repository
 
-این ریپازیتوری شامل مجموعه‌ای از تمرینات و پروژه‌های عملی است که در دوره‌های آموزشی **مکتبخونه** پیاده‌سازی شده‌اند. هدف از این پروژه‌ها، یادگیری و تمرین مفاهیم برنامه‌نویسی پایتون از سطح مقدماتی تا پیشرفته است.
+This repository contains my practice projects and exercises from **Maktabkhooneh** Python courses. Each project demonstrates different concepts of Python programming.
 
-## 🚀 پروژه‌های موجود
+## 📚 Projects
 
-### ۱. [نام پروژه اول]
-- 📝 **توضیحات**: توضیح مختصری درباره پروژه
-- 🛠 **مفاهیم**: لیست مفاهیم استفاده شده
-- 📂 **مسیر**: `roject1/`
+### 1. 🦁 [Zoo Management System](./zoo-management)
+A simple zoo management system demonstrating **Object-Oriented Programming (OOP)** concepts.
+- Classes and inheritance
+- Method overriding
+- Magic methods (`__str__`, `__repr__`)
+- Type hints and docstrings
 
-### ۲. [نام پروژه دوم]
-- 📝 **توضیحات**: توضیح مختصری درباره پروژه
-- 🛠 **مفاهیم**: لیست مفاهیم استفاده شده
-- 📂 **مسیر**: `roject2/`
+### 2. 📝 [To-Do List Manager](./todo-list)
+A command-line task management application with file storage.
+- CSV file handling
+- User input validation
+- Interactive menu system
+- Persistent data storage
 
-### ۳. [نام پروژه سوم]
-- 📝 **توضیحات**: توضیح مختصری درباره پروژه
-- 🛠 **مفاهیم**: لیست مفاهیم استفاده شده
-- 📂 **مسیر**: `roject3/`
+## 🚀 Getting Started
 
-## 🛠 تکنولوژی‌ها و ابزارها
-
-- **زبان برنامه‌نویسی**: ython 3.x
-- **کتابخانه‌های استفاده شده**: 
-  - لیست کتابخانه‌ها (مثل requests, andas, numy و ...)
-- **ابزارهای توسعه**: 
-  - VS Code / yCharm
-  - Git & GitHub
-
-## 📚 مفاهیم پوشش داده شده
-
-- ✅ اصول اولیه پایتون (متغیرها، شرط‌ها، حلقه‌ها)
-- ✅ توابع و ماژول‌ها
-- ✅ کار با فایل‌ها
-- ✅ برنامه‌نویسی شیءگرا (OO)
-- ✅ کار با دیتابیس
-- ✅ وب اسکرپینگ
-- ✅ و ...
-
-## 💻 نحوه اجرا
-
-1. **کلون کردن ریپازیتوری**:
 ```bash
-git clone htts://github.com/username/reository-name.git
-cd reository-name
+# Clone the repository
+git clone https://github.com/username/repository-name.git
 
-ython -m venv venv
-source venv/bin/activate  # در لینوکس/مک
-venv\Scrits\activate     # در ویندوز
+# Navigate to project directory
+cd repository-name
 
-i install -r requirements.txt
+# Run specific projects
+python zoo-management/animal_zoo.py
+python todo-list/todo_list.py
 
-# برای اجرای پروژه اول
-ython roject1/main.y
+📁 Repository Structure
 
-# برای اجرای پروژه دوم
-ython roject2/main.y
-
-reository-name/      
+repository-name/
 │
-├── roject1/
-│   ├── main.y
-│   └── README.md
+├── README.md                 # Main README
+├── .gitignore                # Git ignore file
 │
-├── roject2/
-│   ├── main.y    
-│   └── utils.y
+├── zoo-management/           # Zoo project
+│   ├── README.md             # Project-specific README
+│   └── animal_zoo.py         # Source code
 │
-├── roject3/
-│   ├── main.y
-│   └── data/
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
-
-🤝 مشارکت
-اگر پیشنهادی برای بهبود پروژه‌ها دارید، خوشحال می‌شوم با من در میان بگذارید:
-
-🐛 گزارش باگ
-
-💡 پیشنهاد ویژگی جدید
-
-🔀 ارسال درخواست ull Request
-
-📞 ارتباط با من
-ایمیل: kamankeshalireza30@gmail.com
-
-لینکدین: www.linkedin.com/in/alireza-kamankesh
-
-تلگرام: @alireza_kamankesh 
-
-📜 مجوز
-این پروژه تحت مجوز MIT منتشر شده است. برای اطلاعات بیشتر فایل LICENSE را مطالعه کنید.
-
-⭐️ اگر این پروژه برایتان مفید بود، خوشحال می‌شم که ستاره‌اش کنید! ⭐️
+└── todo-list/                # To-Do List project
+    ├── README.md             # Project-specific README
+    └── todo_list.py          # Source code
 
 
-## نکات مهم برای شخصی‌سازی:
+    🛠️ Technologies Used
+Language: Python 3.6+
 
-1. **نام پروژه‌ها** را با پروژه‌های واقعی خود جایگزین کنید
-2. **توضیحات هر پروژه** را کامل کنید
-3. **کتابخانه‌های استفاده شده** را دقیق بنویسید
-4. **مفاهیم پوشش داده شده** را بر اساس پروژه‌های خود تنظیم کنید
-5. **اطلاعات تماس** خود را وارد کنید
-6. **لینک‌ها** (گیت‌هاب، لینکدین و ...) را اصلاح کنید
+Libraries: Standard Library only
 
-اگر نیاز به ویرایش یا توضیحات بیشتری دارید، بفرمایید تا کمک کنم! 😊
+Tools: Git, GitHub
+
+🎓 What I Learned
+Object-Oriented Programming in Python
+
+File I/O operations
+
+Data persistence with CSV
+
+User input handling
+
+Code organization and documentation
+
+Git version control
+
+📞 Connect With Me
+GitHub: https://github.com/kamankeshalireza30-cloud
+
+Email: kamankeshalireza30@gmail.com
+
+LinkedIn: www.linkedin.com/in/alireza-kamankesh
+
+📝 License
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+⭐️ If you find these projects helpful, please star this repository! ⭐️
