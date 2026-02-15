@@ -1,8 +1,8 @@
 # 🎓 پروژه‌های پایتون - دوره مکتبخونه
 
-![Python Version](https://img.shields.io/badge/python-3.x-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-![Status](https://img.shields.io/badge/status-completed-brightgreen.svg)
+![ython Version](htts://img.shields.io/badge/ython-3.x-blue.svg)
+![License](htts://img.shields.io/badge/license-MIT-green.svg)
+![Status](htts://img.shields.io/badge/status-comleted-brightgreen.svg)
 
 ## 📌 معرفی پروژه
 
@@ -13,25 +13,25 @@
 ### ۱. [نام پروژه اول]
 - 📝 **توضیحات**: توضیح مختصری درباره پروژه
 - 🛠 **مفاهیم**: لیست مفاهیم استفاده شده
-- 📂 **مسیر**: `project1/`
+- 📂 **مسیر**: `roject1/`
 
 ### ۲. [نام پروژه دوم]
 - 📝 **توضیحات**: توضیح مختصری درباره پروژه
 - 🛠 **مفاهیم**: لیست مفاهیم استفاده شده
-- 📂 **مسیر**: `project2/`
+- 📂 **مسیر**: `roject2/`
 
 ### ۳. [نام پروژه سوم]
 - 📝 **توضیحات**: توضیح مختصری درباره پروژه
 - 🛠 **مفاهیم**: لیست مفاهیم استفاده شده
-- 📂 **مسیر**: `project3/`
+- 📂 **مسیر**: `roject3/`
 
 ## 🛠 تکنولوژی‌ها و ابزارها
 
-- **زبان برنامه‌نویسی**: Python 3.x
+- **زبان برنامه‌نویسی**: ython 3.x
 - **کتابخانه‌های استفاده شده**: 
-  - لیست کتابخانه‌ها (مثل requests, pandas, numpy و ...)
+  - لیست کتابخانه‌ها (مثل requests, andas, numy و ...)
 - **ابزارهای توسعه**: 
-  - VS Code / PyCharm
+  - VS Code / yCharm
   - Git & GitHub
 
 ## 📚 مفاهیم پوشش داده شده
@@ -39,7 +39,7 @@
 - ✅ اصول اولیه پایتون (متغیرها، شرط‌ها، حلقه‌ها)
 - ✅ توابع و ماژول‌ها
 - ✅ کار با فایل‌ها
-- ✅ برنامه‌نویسی شیءگرا (OOP)
+- ✅ برنامه‌نویسی شیءگرا (OO)
 - ✅ کار با دیتابیس
 - ✅ وب اسکرپینگ
 - ✅ و ...
@@ -48,33 +48,33 @@
 
 1. **کلون کردن ریپازیتوری**:
 ```bash
-git clone https://github.com/username/repository-name.git
-cd repository-name
+git clone htts://github.com/username/reository-name.git
+cd reository-name
 
-python -m venv venv
+ython -m venv venv
 source venv/bin/activate  # در لینوکس/مک
-venv\Scripts\activate     # در ویندوز
+venv\Scrits\activate     # در ویندوز
 
-pip install -r requirements.txt
+i install -r requirements.txt
 
 # برای اجرای پروژه اول
-python project1/main.py
+ython roject1/main.y
 
 # برای اجرای پروژه دوم
-python project2/main.py
+ython roject2/main.y
 
-repository-name/      
+reository-name/      
 │
-├── project1/
-│   ├── main.py
+├── roject1/
+│   ├── main.y
 │   └── README.md
 │
-├── project2/
-│   ├── main.py    
-│   └── utils.py
+├── roject2/
+│   ├── main.y    
+│   └── utils.y
 │
-├── project3/
-│   ├── main.py
+├── roject3/
+│   ├── main.y
 │   └── data/
 │
 ├── requirements.txt
@@ -88,7 +88,7 @@ repository-name/
 
 💡 پیشنهاد ویژگی جدید
 
-🔀 ارسال درخواست Pull Request
+🔀 ارسال درخواست ull Request
 
 📞 ارتباط با من
 ایمیل: kamankeshalireza30@gmail.com
